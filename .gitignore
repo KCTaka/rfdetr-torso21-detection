@@ -1,0 +1,17 @@
+# Environments
+.venv*
+.env*
+__pycache__/
+
+# Datasets
+TORSO_21_dataset/
+dataset/
+
+# Training Logs
+runs/
+*.pt
+*.cache
+
+# Output Imagery
+sample_prediction.jpg
+sample_grid_predictions.jpg

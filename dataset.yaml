@@ -1,0 +1,13 @@
+path: /workspace/dataset # dataset root dir
+train: train
+val: test
+
+names:
+  0: ball
+  1: robot_blue
+  2: robot_red
+  3: robot_unknown
+  4: goalpost
+  5: L-intersection
+  6: T-intersection
+  7: X-intersection
